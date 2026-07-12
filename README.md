@@ -1,6 +1,7 @@
-Here's a single, clean version that you can put directly into your `README.md`.
 
 # Ansible Setup and Connectivity Verification
+
+> Bootstrap means: Preparing a new server so it is ready to perform its intended job.
 
 ## Objective
 
