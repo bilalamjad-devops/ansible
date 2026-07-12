@@ -2,9 +2,6 @@
 # Ansible Setup and Connectivity Verification
 
 ```architecturediagram
-# Architecture Diagram
-
-```text
                     +---------------------------+
                     |   Ansible Control Node    |
                     |---------------------------|
