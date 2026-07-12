@@ -1,6 +1,35 @@
 
 # Ansible Setup and Connectivity Verification
 
+```architecturediagram
+# Architecture Diagram
+
+```text
+                    +---------------------------+
+                    |   Ansible Control Node    |
+                    |---------------------------|
+                    | • Ansible Installed       |
+                    | • SSH Private Key         |
+                    | • Inventory (hosts.ini)  |
+                    | • Ad-hoc Commands         |
+                    +------------+--------------+
+                                 |
+                     SSH (Port 22)
+                                 |
+          +----------------------+----------------------+
+          |                                             |
+          |                                             |
+          v                                             v
++-------------------------+              +-------------------------+
+|      Web Server 1       |              |      Web Server 2       |
+|-------------------------|              |-------------------------|
+| Ubuntu                  |              | Ubuntu                  |
+| Python 3                |              | Python 3                |
+| Managed by Ansible      |              | Managed by Ansible      |
++-------------------------+              +-------------------------+
+```
+
+
 > Bootstrap means: Preparing a new server so it is ready to perform its intended job.
 
 ## Objective
